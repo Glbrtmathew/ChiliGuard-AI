@@ -1,0 +1,17 @@
+
+{
+    "model_name": "RF-DETR Nano",
+    "task": "Object Detection",
+    "classes": [
+        "flowering",
+        "fruiting",
+        "seedling",
+        "vegetative"
+    ],
+    "epochs": 100,
+    "learning_rate": 0.0001,
+    "batch_size": "auto",
+    "dataset_format": "COCO",
+    "checkpoint_file": "model1.pth",
+    "seed": 42
+}

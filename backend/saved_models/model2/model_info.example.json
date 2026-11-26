@@ -1,0 +1,11 @@
+{
+  "name": "Chili Leaf Disease EfficientNet",
+  "architecture": "efficientnet_b0",
+  "library": "torchvision",
+  "input_size": 224,
+  "class_names": ["healthy", "leaf_curl", "leaf_spot", "whitefly", "yellowish"],
+  "display_names": {
+    "healthy": "Sehat", "leaf_curl": "Keriting Daun", "leaf_spot": "Bercak Daun",
+    "whitefly": "Kutu Kebul", "yellowish": "Daun Menguning"
+  }
+}

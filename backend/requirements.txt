@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+pydantic-settings>=2.2
+pillow>=10.0
+numpy>=1.24
+torch>=2.1
+torchvision>=0.16
+rfdetr            # Model 1 (RF-DETR) - sudah membawa supervision
+# timm            # aktifkan HANYA jika EfficientNet Model 2 dilatih dengan timm

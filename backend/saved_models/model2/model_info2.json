@@ -1,0 +1,35 @@
+
+{
+    "model_name": "tf_efficientnetv2_b0.in1k",
+    "task": "classification",
+    "library": "timm",
+    "checkpoint_file": "model2.pth",
+    "num_classes": 6,
+    "class_names": [
+        "Bacterial_Spot",
+        "Cercospora_Leaf_Spot",
+        "Curl_Virus",
+        "Healthy_Leaf",
+        "Nutrition_Deficiency",
+        "Powdery_Mildew"
+    ],
+    "class_to_idx": {
+        "Bacterial_Spot": 0,
+        "Cercospora_Leaf_Spot": 1,
+        "Curl_Virus": 2,
+        "Healthy_Leaf": 3,
+        "Nutrition_Deficiency": 4,
+        "Powdery_Mildew": 5
+    },
+    "image_size": 224,
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225],
+    "epochs_configured": 40,
+    "epochs_trained": 11,
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "best_epoch": 3,
+    "best_validation_macro_f1": 0.9932629596849257,
+    "test_accuracy": 0.9863945578231292,
+    "test_macro_f1": 0.9874232949990526
+}

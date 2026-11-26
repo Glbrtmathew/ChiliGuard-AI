@@ -1,0 +1,11 @@
+{
+  "name": "Chili RF-DETR",
+  "model_size": "base",
+  "resolution": 560,
+  "class_names": ["leaf", "flower", "fruit_unripe", "fruit_ripe"],
+  "class_id_offset": 0,
+  "display_names": {
+    "leaf": "Daun", "flower": "Bunga",
+    "fruit_unripe": "Buah Muda", "fruit_ripe": "Buah Matang"
+  }
+}
