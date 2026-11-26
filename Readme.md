@@ -268,21 +268,36 @@ flowchart TD
 ```
 
 ### 5.2 UI Screenshots
-<img width="720" height="1600" alt="WhatsApp Image 2026-11-11 at 21 31 00" src="https://github.com/user-attachments/assets/101f6a74-1b36-458c-a59c-db5bdef51221" />
-
-<img width="720" height="1600" alt="12" src="https://github.com/user-attachments/assets/e7ab1bce-c1e7-4c3c-a46b-d18f8bfced1d" />
-
-<img width="720" height="1600" alt="16" src="https://github.com/user-attachments/assets/c062df57-3f06-4a3b-bb2a-79bfa7333a71" />
-
-<img width="720" height="1600" alt="13" src="https://github.com/user-attachments/assets/2a416909-9ce7-4c58-897e-8066fdae6b75" />
-
-<img width="720" height="1600" alt="14" src="https://github.com/user-attachments/assets/6986c247-2e09-487c-9208-c104c85769a6" />
-
-<img width="720" height="1600" alt="15" src="https://github.com/user-attachments/assets/89ce8a45-48e4-4509-8b64-2162380a36a6" />
-
-
-Add your application screenshots below. You can replace the image paths
-with the actual files you upload to `assets/screenshots/`.
+<table>
+  <tr>
+    <td align="center">
+      <b>1. Home Screen</b><br><br>
+      <img width="210" alt="Home Screen" src="https://github.com/user-attachments/assets/101f6a74-1b36-458c-a59c-db5bdef51221" />
+    </td>
+    <td align="center">
+      <b>2. Analisis & Tren Kesehatan</b><br><br>
+      <img width="210" alt="Analisis dan Tren Kesehatan" src="https://github.com/user-attachments/assets/e7ab1bce-c1e7-4c3c-a46b-d18f8bfced1d" />
+    </td>
+    <td align="center">
+      <b>3. Analisis Fase Pertumbuhan</b><br><br>
+      <img width="210" alt="Analisis Fase Pertumbuhan" src="https://github.com/user-attachments/assets/c062df57-3f06-4a3b-bb2a-79bfa7333a71" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>4. Deteksi Objek & Daun</b><br><br>
+      <img width="210" alt="Deteksi Objek dan Daun" src="https://github.com/user-attachments/assets/2a416909-9ce7-4c58-897e-8066fdae6b75" />
+    </td>
+    <td align="center">
+      <b>5. Detail Hasil Deteksi</b><br><br>
+      <img width="210" alt="Detail Hasil Deteksi" src="https://github.com/user-attachments/assets/6986c247-2e09-487c-9208-c104c85769a6" />
+    </td>
+    <td align="center">
+      <b>6. Pengetahuan & Riwayat</b><br><br>
+      <img width="210" alt="Pengetahuan dan Riwayat" src="https://github.com/user-attachments/assets/89ce8a45-48e4-4509-8b64-2162380a36a6" />
+    </td>
+  </tr>
+</table>
 
 
   Screen        Screenshot
