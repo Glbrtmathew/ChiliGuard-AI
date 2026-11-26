@@ -268,9 +268,22 @@ flowchart TD
 ```
 
 ### 5.2 UI Screenshots
+<img width="720" height="1600" alt="WhatsApp Image 2026-11-11 at 21 31 00" src="https://github.com/user-attachments/assets/101f6a74-1b36-458c-a59c-db5bdef51221" />
+
+<img width="720" height="1600" alt="12" src="https://github.com/user-attachments/assets/e7ab1bce-c1e7-4c3c-a46b-d18f8bfced1d" />
+
+<img width="720" height="1600" alt="16" src="https://github.com/user-attachments/assets/c062df57-3f06-4a3b-bb2a-79bfa7333a71" />
+
+<img width="720" height="1600" alt="13" src="https://github.com/user-attachments/assets/2a416909-9ce7-4c58-897e-8066fdae6b75" />
+
+<img width="720" height="1600" alt="14" src="https://github.com/user-attachments/assets/6986c247-2e09-487c-9208-c104c85769a6" />
+
+<img width="720" height="1600" alt="15" src="https://github.com/user-attachments/assets/89ce8a45-48e4-4509-8b64-2162380a36a6" />
+
 
 Add your application screenshots below. You can replace the image paths
 with the actual files you upload to `assets/screenshots/`.
+
 
   Screen        Screenshot
   ------------- ------------------------------------
