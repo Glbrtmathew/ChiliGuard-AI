@@ -180,26 +180,14 @@ models are ready.
 The loader modules connect each trained checkpoint to the inference
 pipeline.
 
-  -----------------------------------------------------------------------
-  File                                Responsibility
-  ----------------------------------- -----------------------------------
-  `base_loader.py`                    Shared utilities for reading model
-                                      metadata/checkpoints, selecting the
-                                      device, preparing transforms,
-                                      building a classifier, and running
-                                      classification.
+ 
+| File | Responsibility |
+| :--- | :--- |
+| `base_loader.py` | Shared utilities for reading model metadata/checkpoints, selecting the device, preparing transforms, building a classifier, and running classification. |
+| `model1_loader.py` | Loads RF-DETR and runs growth-stage object detection. |
+| `model2_loader.py` | Loads the EfficientNetV2-B0 classifier through `timm`, including its class metadata, preprocessing, and trained weights. |
+| `model3_loader.py` | Loads YOLO through Ultralytics and runs individual-leaf detection. |
 
-  `model1_loader.py`                  Loads RF-DETR and runs growth-stage
-                                      object detection.
-
-  `model2_loader.py`                  Loads the EfficientNetV2-B0
-                                      classifier through `timm`,
-                                      including its class metadata,
-                                      preprocessing, and trained weights.
-
-  `model3_loader.py`                  Loads YOLO through Ultralytics and
-                                      runs individual-leaf detection.
-  -----------------------------------------------------------------------
 
 The loaders handle model initialization and inference. The training
 workflows are documented separately in the notebooks.
