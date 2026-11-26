@@ -299,15 +299,6 @@ flowchart TD
   </tr>
 </table>
 
-
-  Screen        Screenshot
-  ------------- ------------------------------------
-  Home          `assets/screenshots/home.png`
-  Scan          `assets/screenshots/scan.png`
-  Scan Result   `assets/screenshots/result.png`
-  Knowledge     `assets/screenshots/knowledge.png`
-  History       `assets/screenshots/history.png`
-
 ## 6. Running the Application
 
 ### Backend
