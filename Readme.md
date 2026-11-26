@@ -15,22 +15,13 @@ identifying plant growth stages and analyzing individual leaves.
 ChiliGuard AI uses three models with different but connected
 responsibilities:
 
-  -------------------------------------------------------------------------
-  Model             Architecture        Main task         Output
-  ----------------- ------------------- ----------------- -----------------
-  Model 1           RF-DETR             Detect chili      Bounding boxes
-                                        plant growth      and growth-stage
-                                        stages            labels
+ 
+| Model | Architecture | Main task | Output |
+| :--- | :--- | :--- | :--- |
+| Model 1 | RF-DETR | Detect chili plant growth stages | Bounding boxes and growth-stage labels |
+| Model 2 | EfficientNetV2-B0 (`timm`) | Classify the condition of a leaf image/crop | Predicted class and class scores |
+| Model 3 | YOLO11n (Ultralytics) | Detect individual leaves | Leaf bounding boxes and detection confidence |
 
-  Model 2           EfficientNetV2-B0   Classify the      Predicted class
-                    (`timm`)            condition of a    and class scores
-                                        leaf image/crop   
-
-  Model 3           YOLO11n             Detect individual Leaf bounding
-                    (Ultralytics)       leaves            boxes and
-                                                          detection
-                                                          confidence
-  -------------------------------------------------------------------------
 
 **How the models work together**
 
